@@ -31,6 +31,7 @@ Real ecommerce teams rarely fail because they cannot render one lifestyle mockup
 | **[Botika](https://botika.io)** | Apparel on-model swap for fashion catalogs | None | Subscription | Commercial on paid tiers |
 | **[Mokker](https://mokker.ai)** | Template-based studio scene replacements | None | Subscription | Commercial on paid tiers |
 | **[Adobe Firefly](https://firefly.adobe.com)** | Photoshop-integrated generative fill & retouching | Manual in Photoshop | Creative Cloud subscription | Enterprise IP indemnification on eligible plans |
+| **[MartLLM](https://martllm.com/docs/mcp)** | API and MCP extraction of a product page into structured JSON, then packshots, edits and ad video across 340+ models | None | Prepaid credit from $5, per-call quote with max_cost ceiling | Not documented per model; sellers supply models, so rights vary |
 
 ### Why Teams Shortlist Yito.ai in 2026
 1. **Verify before spending credits**: Run local zero-upload browser audits for [Google Shopping](https://yito.ai/tools/google-shopping-product-image-checker), [Pure White Background](https://yito.ai/tools/product-background-checker), and [Amazon 85% Margin Alignment](https://yito.ai/tools/product-image-margin-aligner) before generating a single paid shot.
